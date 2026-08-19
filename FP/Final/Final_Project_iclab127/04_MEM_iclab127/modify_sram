@@ -1,0 +1,18 @@
+#!/bin/bash
+
+file="$1"
+
+sed -i \
+    -e 's/core/core_5040/g' \
+    -e 's/ME1/metal1/g' \
+    -e 's/ME2/metal2/g' \
+    -e 's/ME3/metal3/g' \
+    -e 's/ME4/metal4/g' \
+    -e 's/ME5/metal5/g' \
+    -e 's/ME6/metal6/g' \
+    -e 's/VI1/via/g' \
+    -e 's/VI2/via2/g' \
+    -e 's/VI3/via3/g' \
+    -e 's/VI4/via4/g' \
+    -e 's/VI5/via5/g' \
+    "$file"

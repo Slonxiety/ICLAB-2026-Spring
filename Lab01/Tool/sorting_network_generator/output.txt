@@ -1,0 +1,65 @@
+
+module Cmp_Swap(
+    input [16:0] in_pair_1,
+    input [16:0] in_pair_2,
+
+    output [16:0] out_pair_1,
+    output [16:0] out_pair_2
+);
+
+assign out_pair_1[16] = in_pair_1[16] || in_pair_2[16];
+assign out_pair_2[16] = in_pair_1[16] && in_pair_2[16];
+
+assign out_pair_1[15:0] = in_pair_2[16]? in_pair_2[15:0] : in_pair_1[15:0];
+assign out_pair_2[15:0] = in_pair_2[16]? in_pair_1[15:0] : in_pair_2[15:0];
+
+endmodule
+
+wire [16:0] inter_pairs [75:0];
+
+Cmp_Swap u_cmp_swap_0 (.in_pair_1(input_pairs[0]), .in_pair_2(input_pairs[2]), .out_pair_1(inter_pairs[0]), .out_pair_2(inter_pairs[1]));
+Cmp_Swap u_cmp_swap_1 (.in_pair_1(input_pairs[1]), .in_pair_2(input_pairs[3]), .out_pair_1(inter_pairs[2]), .out_pair_2(inter_pairs[3]));
+Cmp_Swap u_cmp_swap_2 (.in_pair_1(input_pairs[4]), .in_pair_2(input_pairs[6]), .out_pair_1(inter_pairs[4]), .out_pair_2(inter_pairs[5]));
+Cmp_Swap u_cmp_swap_3 (.in_pair_1(input_pairs[5]), .in_pair_2(input_pairs[7]), .out_pair_1(inter_pairs[6]), .out_pair_2(inter_pairs[7]));
+Cmp_Swap u_cmp_swap_4 (.in_pair_1(inter_pairs[0]), .in_pair_2(inter_pairs[4]), .out_pair_1(inter_pairs[8]), .out_pair_2(inter_pairs[9]));
+Cmp_Swap u_cmp_swap_5 (.in_pair_1(inter_pairs[2]), .in_pair_2(inter_pairs[6]), .out_pair_1(inter_pairs[10]), .out_pair_2(inter_pairs[11]));
+Cmp_Swap u_cmp_swap_6 (.in_pair_1(inter_pairs[1]), .in_pair_2(inter_pairs[5]), .out_pair_1(inter_pairs[12]), .out_pair_2(inter_pairs[13]));
+Cmp_Swap u_cmp_swap_7 (.in_pair_1(inter_pairs[3]), .in_pair_2(inter_pairs[7]), .out_pair_1(inter_pairs[14]), .out_pair_2(inter_pairs[15]));
+Cmp_Swap u_cmp_swap_8 (.in_pair_1(inter_pairs[8]), .in_pair_2(inter_pairs[10]), .out_pair_1(inter_pairs[16]), .out_pair_2(inter_pairs[17]));
+Cmp_Swap u_cmp_swap_9 (.in_pair_1(inter_pairs[12]), .in_pair_2(inter_pairs[14]), .out_pair_1(inter_pairs[18]), .out_pair_2(inter_pairs[19]));
+Cmp_Swap u_cmp_swap_10 (.in_pair_1(inter_pairs[9]), .in_pair_2(inter_pairs[11]), .out_pair_1(inter_pairs[20]), .out_pair_2(inter_pairs[21]));
+Cmp_Swap u_cmp_swap_11 (.in_pair_1(inter_pairs[13]), .in_pair_2(inter_pairs[15]), .out_pair_1(inter_pairs[22]), .out_pair_2(inter_pairs[23]));
+Cmp_Swap u_cmp_swap_12 (.in_pair_1(inter_pairs[18]), .in_pair_2(inter_pairs[20]), .out_pair_1(inter_pairs[24]), .out_pair_2(inter_pairs[25]));
+Cmp_Swap u_cmp_swap_13 (.in_pair_1(inter_pairs[19]), .in_pair_2(inter_pairs[21]), .out_pair_1(inter_pairs[26]), .out_pair_2(inter_pairs[27]));
+Cmp_Swap u_cmp_swap_14 (.in_pair_1(inter_pairs[17]), .in_pair_2(inter_pairs[25]), .out_pair_1(inter_pairs[28]), .out_pair_2(inter_pairs[29]));
+Cmp_Swap u_cmp_swap_15 (.in_pair_1(inter_pairs[26]), .in_pair_2(inter_pairs[22]), .out_pair_1(inter_pairs[30]), .out_pair_2(inter_pairs[31]));
+Cmp_Swap u_cmp_swap_16 (.in_pair_1(inter_pairs[28]), .in_pair_2(inter_pairs[24]), .out_pair_1(inter_pairs[32]), .out_pair_2(inter_pairs[33]));
+Cmp_Swap u_cmp_swap_17 (.in_pair_1(inter_pairs[30]), .in_pair_2(inter_pairs[29]), .out_pair_1(inter_pairs[34]), .out_pair_2(inter_pairs[35]));
+Cmp_Swap u_cmp_swap_18 (.in_pair_1(inter_pairs[27]), .in_pair_2(inter_pairs[31]), .out_pair_1(inter_pairs[36]), .out_pair_2(inter_pairs[37]));
+Cmp_Swap u_cmp_swap_19 (.in_pair_1(input_pairs[8]), .in_pair_2(input_pairs[10]), .out_pair_1(inter_pairs[38]), .out_pair_2(inter_pairs[39]));
+Cmp_Swap u_cmp_swap_20 (.in_pair_1(input_pairs[9]), .in_pair_2(input_pairs[11]), .out_pair_1(inter_pairs[40]), .out_pair_2(inter_pairs[41]));
+Cmp_Swap u_cmp_swap_21 (.in_pair_1(input_pairs[12]), .in_pair_2(input_pairs[14]), .out_pair_1(inter_pairs[42]), .out_pair_2(inter_pairs[43]));
+Cmp_Swap u_cmp_swap_22 (.in_pair_1(input_pairs[13]), .in_pair_2(input_pairs[15]), .out_pair_1(inter_pairs[44]), .out_pair_2(inter_pairs[45]));
+Cmp_Swap u_cmp_swap_23 (.in_pair_1(inter_pairs[38]), .in_pair_2(inter_pairs[42]), .out_pair_1(inter_pairs[46]), .out_pair_2(inter_pairs[47]));
+Cmp_Swap u_cmp_swap_24 (.in_pair_1(inter_pairs[40]), .in_pair_2(inter_pairs[44]), .out_pair_1(inter_pairs[48]), .out_pair_2(inter_pairs[49]));
+Cmp_Swap u_cmp_swap_25 (.in_pair_1(inter_pairs[39]), .in_pair_2(inter_pairs[43]), .out_pair_1(inter_pairs[50]), .out_pair_2(inter_pairs[51]));
+Cmp_Swap u_cmp_swap_26 (.in_pair_1(inter_pairs[41]), .in_pair_2(inter_pairs[45]), .out_pair_1(inter_pairs[52]), .out_pair_2(inter_pairs[53]));
+Cmp_Swap u_cmp_swap_27 (.in_pair_1(inter_pairs[46]), .in_pair_2(inter_pairs[48]), .out_pair_1(inter_pairs[54]), .out_pair_2(inter_pairs[55]));
+Cmp_Swap u_cmp_swap_28 (.in_pair_1(inter_pairs[50]), .in_pair_2(inter_pairs[52]), .out_pair_1(inter_pairs[56]), .out_pair_2(inter_pairs[57]));
+Cmp_Swap u_cmp_swap_29 (.in_pair_1(inter_pairs[47]), .in_pair_2(inter_pairs[49]), .out_pair_1(inter_pairs[58]), .out_pair_2(inter_pairs[59]));
+Cmp_Swap u_cmp_swap_30 (.in_pair_1(inter_pairs[51]), .in_pair_2(inter_pairs[53]), .out_pair_1(inter_pairs[60]), .out_pair_2(inter_pairs[61]));
+Cmp_Swap u_cmp_swap_31 (.in_pair_1(inter_pairs[56]), .in_pair_2(inter_pairs[58]), .out_pair_1(inter_pairs[62]), .out_pair_2(inter_pairs[63]));
+Cmp_Swap u_cmp_swap_32 (.in_pair_1(inter_pairs[57]), .in_pair_2(inter_pairs[59]), .out_pair_1(inter_pairs[64]), .out_pair_2(inter_pairs[65]));
+Cmp_Swap u_cmp_swap_33 (.in_pair_1(inter_pairs[55]), .in_pair_2(inter_pairs[63]), .out_pair_1(inter_pairs[66]), .out_pair_2(inter_pairs[67]));
+Cmp_Swap u_cmp_swap_34 (.in_pair_1(inter_pairs[64]), .in_pair_2(inter_pairs[60]), .out_pair_1(inter_pairs[68]), .out_pair_2(inter_pairs[69]));
+Cmp_Swap u_cmp_swap_35 (.in_pair_1(inter_pairs[66]), .in_pair_2(inter_pairs[62]), .out_pair_1(inter_pairs[70]), .out_pair_2(inter_pairs[71]));
+Cmp_Swap u_cmp_swap_36 (.in_pair_1(inter_pairs[68]), .in_pair_2(inter_pairs[67]), .out_pair_1(inter_pairs[72]), .out_pair_2(inter_pairs[73]));
+Cmp_Swap u_cmp_swap_37 (.in_pair_1(inter_pairs[65]), .in_pair_2(inter_pairs[69]), .out_pair_1(inter_pairs[74]), .out_pair_2(inter_pairs[75]));
+Cmp_Swap u_cmp_swap_38 (.in_pair_1(inter_pairs[16]), .in_pair_2(inter_pairs[61]), .out_pair_1(out_layer_0), .out_pair_2(out_layer_15));
+Cmp_Swap u_cmp_swap_39 (.in_pair_1(inter_pairs[32]), .in_pair_2(inter_pairs[75]), .out_pair_1(out_layer_1), .out_pair_2(out_layer_14));
+Cmp_Swap u_cmp_swap_40 (.in_pair_1(inter_pairs[33]), .in_pair_2(inter_pairs[74]), .out_pair_1(out_layer_2), .out_pair_2(out_layer_13));
+Cmp_Swap u_cmp_swap_41 (.in_pair_1(inter_pairs[34]), .in_pair_2(inter_pairs[73]), .out_pair_1(out_layer_3), .out_pair_2(out_layer_12));
+Cmp_Swap u_cmp_swap_42 (.in_pair_1(inter_pairs[35]), .in_pair_2(inter_pairs[72]), .out_pair_1(out_layer_4), .out_pair_2(out_layer_11));
+Cmp_Swap u_cmp_swap_43 (.in_pair_1(inter_pairs[36]), .in_pair_2(inter_pairs[71]), .out_pair_1(out_layer_5), .out_pair_2(out_layer_10));
+Cmp_Swap u_cmp_swap_44 (.in_pair_1(inter_pairs[37]), .in_pair_2(inter_pairs[70]), .out_pair_1(out_layer_6), .out_pair_2(out_layer_9));
+Cmp_Swap u_cmp_swap_45 (.in_pair_1(inter_pairs[23]), .in_pair_2(inter_pairs[54]), .out_pair_1(out_layer_7), .out_pair_2(out_layer_8));
