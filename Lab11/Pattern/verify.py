@@ -81,5 +81,5 @@ def main(folder_path: Path):
 
 if __name__ == "__main__":
     main(
-        folder_path = Path("from cs group 2/")
+        folder_path = Path("output ext/")
     )

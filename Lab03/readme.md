@@ -4,7 +4,7 @@
 
 ### HARVESTER + DRAM_CTRL
 
-Performance = Cyle * Cycle Time * Area$^2$
+Performance = Cycle * Cycle Time * Area$^2$
 
 | Version    | Cycle  | CT   | Area             | Performance | Details                     |
 | ---------- | ------ | ---- | ---------------- | ----------- | --------------------------- |

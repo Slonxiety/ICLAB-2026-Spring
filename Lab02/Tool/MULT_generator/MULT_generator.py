@@ -119,11 +119,6 @@ partials = []  # format: (delay, signal_name)
 for i in range(c_width):
     partials.append([])
 
-def push_partial_normal (bit_signif, delay, signal_name):
-    #if (bit_signif >= c_width): return
-    if (bit_signif >= 2 * m_width): return
-    heapq.heappush(partials[bit_signif], (delay, signal_name))
-
 def push_partial_carry (bit_signif, delay, signal_name):
     if (bit_signif >= c_width): return
     heapq.heappush(partials[bit_signif], (delay, signal_name))

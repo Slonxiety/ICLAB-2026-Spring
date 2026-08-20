@@ -218,7 +218,7 @@ class DCache_SD(Cache):
             else:
                 if hit:
                     if self.dirty is None or self.dirty != idx:
-                        if self.dirty != idx:
+                        if self.dirty is not None:
                             self.add_delay(f"write back dirty due to wrong block", 512 + 2 * self.s_block)
                             self.add_activity(self.s_block, 0)
                         self.dirty = idx

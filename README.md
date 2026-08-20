@@ -7,16 +7,15 @@
 ## Files
 .
 ├── README.md
-├── Lab01 - Lab12, Midterm Project, Final Project, OT, Bonus
-│   ├── final      (final upload untar)
-│   └── work       (my messy working directory)
-├── Submission
-│   └── \*.tar.gz  (final upload tar)
-└── tools
-    ├── LICENSE
-    ├── io_pad_placer (for Lab11 & Lab12)
-    ├── mac_generator (for Lab02)
-    └── sorting_network_generator (tried for Lab01)
+├── Lab01 - Lab12, MP, FP, OT, Bonus
+│   ├── readme.md
+│   ├── Final      (final uploaded untarred)
+│   ├── Production (production files / different versions)
+│   ├── Pattern    (pattern I made for the lab)
+│   ├── Tool       (some python code / script that helped this lab)
+│   └── Best Code  (best code representation, in Lab03 & FP)
+└── Submission
+    └── \*.tar.gz  (final uploaded tar)
 
 ## Statistics
 
@@ -26,10 +25,10 @@ Withdrawn:  60
 Average (Remained): 81.60
 Average (Pass):     85.44
 
-| Rank      | A+    | A     | A-    | B+    | B    | B-   | C+   | C    | C-   | E    |
-| --------- | ----- | ----- | ----- | ----- | ---- | ---- | ---- | ---- | ---- | ---- |
-| Number    | 25    | 18    | 12    | 12    | 5    | 4    | 3    | 1    | 0    | 3    |
-| Pecentage | 30.1% | 21.7% | 14.5% | 14.5% | 6.0% | 4.8% | 3.6% | 1.2% | 0.0% | 3.6% |
+| Rank       | A+    | A     | A-    | B+    | B    | B-   | C+   | C    | C-   | E    |
+| ---------- | ----- | ----- | ----- | ----- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Number     | 25    | 18    | 12    | 12    | 5    | 4    | 3    | 1    | 0    | 3    |
+| Percentage | 30.1% | 21.7% | 14.5% | 14.5% | 6.0% | 4.8% | 3.6% | 1.2% | 0.0% | 3.6% |
 
 ## Assignments Brief
 
@@ -77,11 +76,11 @@ Account: ICLAB 127
 | Mid. Project |   8%   |  99.66 | 1st  |   21    |            |     2.895      |     1.791      |
 | Fin. Project |   8%   |  94.59 | 1st  | 7<br>11 |            | 1.354<br>1.575 | 0.137<br>0.222 |
 
-* Perf vs. 1de/2de meant the performace ratio against the best code of 1de/2de.
+* Perf vs. 1de/2de meant the performance ratio against the best code of 1de/2de.
 
 Bonus Score:
  - (+1%)   Google Form
- - (+1.5%) AI Questionaire
+ - (+1.5%) AI Questionnaire
  - (+1.5%) ADFP
  - (+2%)   Best Code
      - Lab03 2de rank 1

@@ -24,3 +24,29 @@ I-Cache s32 b32                        9792          952         1632
 D-Cache SDirty s128 p64 b64           59264         4071         1024
 D-Cache MDirty s128 p64 b64           40704         2215         1024
 D-Cache s128 b64                      81408          154         1024
+[I-Cache s32 b32] total delay = 9600 cycles
+  cache miss: 50x, 9600
+
+[I-Cache s32 b32] total delay = 9792 cycles
+  cache miss: 51x, 9792
+
+[D-Cache SDirty s128 p64 b64] total delay = 44544 cycles
+  read miss: 16x, 10240
+  force write back: 18x, 11520
+  write miss: 22x, 11264
+  write back dirty: 5x, 3200
+  write back dirty due to wrong block: 13x, 8320
+
+[D-Cache MDirty s128 p64 b64] total delay = 40704 cycles
+  read miss: 16x, 10240
+  force write back dirty: 23x, 14720
+  write miss: 22x, 11264
+  write back dirty: 7x, 4480
+
+Name                                  Delay     R active     W active
+---------------------------------------------------------------------
+I-Cache s32 b32                        9600          952         1600
+I-Cache s32 b32                        9792          952         1632
+D-Cache SDirty s128 p64 b64           44544         2599         1024
+D-Cache MDirty s128 p64 b64           40704         2215         1024
+D-Cache s128 b64                      81408          154         1024

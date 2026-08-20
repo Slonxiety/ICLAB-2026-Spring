@@ -1,0 +1,31 @@
+#!/bin/bash
+
+set -euo pipefail
+
+if [[ $# -ne 1 ]]; then
+    echo "Usage: $0 <user>" >&2
+    exit 2
+fi
+
+user="$1"
+source_dir="09_SUBMIT/Final_Project_${user}"
+
+if [[ ! -d "$source_dir" ]]; then
+    echo "Submission directory not found: $source_dir" >&2
+    exit 1
+fi
+
+cp "$source_dir/filelist_${user}.f"    00_TESTBED/filelist.f
+cp "$source_dir/DCCPU_${user}.v"       01_RTL/DCCPU.v
+# cp "$source_dir/syn_${user}.tcl"     02_SYN/syn.tcl
+cp -R "$source_dir/04_MEM_${user}/."   04_MEM/
+
+cp "$source_dir/mmmc_${user}.view"     05_APR/mmmc.view
+cp "$source_dir/CHIP_${user}.sdc"      05_APR/CHIP.sdc
+cp "$source_dir/CHIP_cts_${user}.sdc"  05_APR/CHIP_cts.sdc
+cp "$source_dir/CHIP_${user}.inn"      05_APR/CHIP.inn
+cp "$source_dir/CHIP_${user}.io"       05_APR/CHIP.io
+cp "$source_dir/CHIP_${user}.v"        05_APR/CHIP.v
+cp "$source_dir/CHIP_${user}.sdf"      05_APR/CHIP.sdf
+
+cp -R "$source_dir/CHIP_${user}.inn.dat/." 05_APR/CHIP.inn.dat/

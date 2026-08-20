@@ -2,7 +2,7 @@
 
 ## Production & Final
 
-Performance = Cycle * Cylce Time * Area
+Performance = Cycle * Cycle Time * Area
 
 | Version    | Cycle  | CT   | Area    | Performance | Details                     |
 | ---------- | ------ | ---- | ------- | ----------- | --------------------------- |

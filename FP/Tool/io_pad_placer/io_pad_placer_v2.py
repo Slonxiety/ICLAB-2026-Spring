@@ -145,17 +145,6 @@ bot = [
 ]
 
 # ----------------------------------------------------------------------
-# Human string sorting
-# ----------------------------------------------------------------------
-import re
-
-def atoi(text):
-    return int(text) if text.isdigit() else text
-
-def natural_keys(text):
-    return [ atoi(c) for c in re.split(r'(\d+)', text) ]
-
-# ----------------------------------------------------------------------
 # Pad helpers
 # ----------------------------------------------------------------------
 
@@ -249,76 +238,6 @@ def side_pad_lists():
         ("left",   list(iter_side(left,  power_count))),
     ]
 
-
-def all_ordered_pads():
-    """Yield all pads in physical order: top, right, bottom, left."""
-    for side_name, pads in side_pad_lists():
-        for pad in pads:
-            yield side_name, pad
-
-
-def pad_group(pad):
-    """Return display group: input/output/power_io/core_io."""
-    if pad["type"] == "signal":
-        return "input" if pad["direction"] == "I" else "output"
-
-    if pad["type"] == "power":
-        if pad["cell"] in {"VCC3IOD", "GNDIOD"}:
-            return "power_io"
-        if pad["cell"] in {"VCCKD", "GNDKD"}:
-            return "core_io"
-
-    raise ValueError(f"Unknown pad group for pad: {pad}")
-
-
-def grouped_pads(pads):
-    """Return pads grouped as input/output/power_io/core_io, preserving order inside each group."""
-    groups = {"input": [], "output": [], "power_io": [], "core_io": []}
-    for pad in pads:
-        groups[pad_group(pad)].append(pad)
-    return groups
-
-
-def print_one_chip_shell_pad(pad, max_cell, max_name, max_core, max_chip):
-    """Print one CHIP_SHELL pad instance."""
-    if pad["type"] == "power":
-        print(f'{pad["cell"]:<{max_cell}} {pad["pad_name"]:<{max_name}} ();')
-    elif pad["direction"] == "I":
-        print(
-            f'{"XMD":<{max_cell}} {pad["pad_name"]:<{max_name}} '
-            f'( .O({pad["core_pin"]:<{max_core}}), '
-            f'.I({pad["chip_pin"]:<{max_chip}}), '
-            f".PU(1'b0), .PD(1'b0), .SMT(1'b0));"
-        )
-    elif pad["direction"] == "O":
-        print(
-            f'{"YA2GSD":<{max_cell}} {pad["pad_name"]:<{max_name}} '
-            f'(.I({pad["core_pin"]:<{max_core}}), '
-            f'.O({pad["chip_pin"]:<{max_chip}}), '
-            f".E(1'b1), .E2(1'b1), .E4(1'b1), .E8(1'b0), .SR(1'b0));"
-        )
-    else:
-        raise ValueError(f'Unknown pad direction: {pad["direction"]}')
-
-
-def print_chip_shell():
-    """Print all pads for CHIP_SHELL, grouped by input/output/power_io/core_io."""
-    pads = [pad for _side, pad in all_ordered_pads()]
-    pads.sort(key = lambda x: natural_keys(x["pad_name"]))
-
-    max_cell = max(len(pad.get("cell", "YA2GSD" if pad.get("direction") == "O" else "XMD"))
-                   for pad in pads)
-    max_name = max(len(pad["pad_name"]) for pad in pads)
-    max_core = max((len(pad.get("core_pin", "")) for pad in pads), default=0)
-    max_chip = max((len(pad.get("chip_pin", "")) for pad in pads), default=0)
-
-    for group_name, group in grouped_pads(pads).items():
-        print(f"// {group_name}")
-        for pad in group:
-            print_one_chip_shell_pad(pad, max_cell, max_name, max_core, max_chip)
-        print()
-
-
 def print_io_side(side_name: str, pads):
     """Print one side for CHIP.io."""
     # Align the whole name="..." field.
@@ -339,8 +258,5 @@ def print_chip_io():
 
 
 if __name__ == "__main__":
-    print("// ---------------- CHIP_SHELL pads ----------------")
-    print_chip_shell()
-    print()
     print("# ---------------- CHIP.io pads ----------------")
     print_chip_io()

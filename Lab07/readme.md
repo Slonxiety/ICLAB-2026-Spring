@@ -2,12 +2,12 @@
 
 ## Regarding JG formal verification
 
-**Notice: This section consists of my thoughts after this lab. They are not gauranteed to be correct or valid.**
+**Notice: This section consists of my thoughts after this lab. They are not guaranteed to be correct or valid.**
 
 The goal of formal verification is to prove the system behaves correctly under any circumstance. This is usually done:
 1. Intellects (AI or human) could prove that, if a system abides a set of rules, the system would function correctly under any circumstances.
 2. This ruleset could be translated into properties such as assertions, covers, etc.
-3. Formal verification would prove that the design mathmetically (or logically) passes these properties, thus proving the design is correct under any circumstances.
+3. Formal verification would prove that the design mathmatically (or logically) passes these properties, thus proving the design is correct under any circumstances.
 
 However, in this lab, we'll only go through the third section. Therefore, even if the design abide another ruleset that could be proven correct, it won't pass this lab's formal verification.
 

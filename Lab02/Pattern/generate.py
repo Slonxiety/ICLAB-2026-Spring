@@ -48,7 +48,7 @@ def main(total_case: int, folder_path: Path, lsc_extreme: bool = False):
     
     # G output
     with open(folder_path / "output_g_ccm.txt", "w", encoding="utf-8") as f:
-        f.write("// After DPC + Demosaic + CCM - R" + "\n")
+        f.write("// After DPC + Demosaic + CCM - G" + "\n")
         
         for i in range(total_case):
             f.write(f"// Pattern {i}" + "\n")
@@ -58,7 +58,7 @@ def main(total_case: int, folder_path: Path, lsc_extreme: bool = False):
     
     # B output
     with open(folder_path / "output_b_ccm.txt", "w", encoding="utf-8") as f:
-        f.write("// After DPC + Demosaic + CCM - R" + "\n")
+        f.write("// After DPC + Demosaic + CCM - B" + "\n")
         
         for i in range(total_case):
             f.write(f"// Pattern {i}" + "\n")

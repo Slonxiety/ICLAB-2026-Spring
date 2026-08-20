@@ -11,4 +11,4 @@ Performance = Cycle * (APR Cycle Time * APR Area)
 
 ## Pattern
 
-The TA already provided the demo's pattern. This python pattern is copied from lab 02, but add two feature: loading lsc gain map and output lsc multiply coefficent in `output ext/lsc_G.txt`, which could be built into constant table lookup in verilog.
+The TA already provided the demo's pattern. This python pattern is copied from lab 02, but add two feature: loading lsc gain map and output lsc multiply coefficient in `output ext/lsc_G.txt`, which could be built into constant table lookup in verilog.

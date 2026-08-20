@@ -3,7 +3,7 @@
 
 ## Production & Final
 
-Performance = Cyle * Cycle Time * Area
+Performance = Cycle * Cycle Time * Area$^2$
 
 | Version | Cycle | CT  | Area   | Performance | Details                            |
 | ------- | ----- | --- | ------ | ----------- | ---------------------------------- |
