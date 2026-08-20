@@ -88,3 +88,10 @@ Bonus Score:
      - Final Project top 20% (rank < 16) in both performance matrix
 
 Final Score: 103.91
+
+## License
+
+My original contributions are available under a scoped MIT license. Third-party
+material—including course documents, supplied patterns and testbeds, and vendor
+artifacts—is excluded and remains under its existing terms. See
+[LICENSE.md](LICENSE.md) for the complete scope and terms.
