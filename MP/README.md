@@ -1,4 +1,3 @@
-
 # Midterm Project
 
 ## Production & Final
@@ -11,7 +10,8 @@ Performance = Cycle * Cylce Time * Area$^2$
 | ------- | ----- | --- | ------ | ----------- | ------- |
 | final   | 92476 | 4.2 | 245350 | 23.38 Qi    |         |
 
-Cycle counts are the result of TA's pattern, which has 952 instructions on both core.
+Cycle counts are the result of TA's pattern, which has 952 instructions on both
+core.
 
 ### Pattern
 
@@ -26,11 +26,11 @@ Known issues in the submitted
   terminate. In `verify_registers`, the loops use `j = j - 1` while testing
   `j < 8` or `j < 16`; they should have incremented `j`. The mistake was
   introduced late and was not caught before submission.
-- The pattern contains both the original golden model and a copied model used for
-  parallel-execution checking. DRAM results should be compared with the copied
-  model only. Comparing against the original model can falsely fail when the DUT
-  executes independent instructions in a different order and therefore changes
-  the order of DRAM writes.
+- The pattern contains both the original golden model and a copied model used
+  for parallel-execution checking. DRAM results should be compared with the
+  copied model only. Comparing against the original model can falsely fail when
+  the DUT executes independent instructions in a different order and therefore
+  changes the order of DRAM writes.
 - A cleaner instruction-generation interface was proposed but not completed due
   to time pressure. The intended form was
   `pc = write_inst(core, pc, r_inst(I_ADD, 3, 4, 5));`.

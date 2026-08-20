@@ -11,9 +11,9 @@ Performance = (Cycle * Cycle Time)$^2$ * Area
 | v3      | 501884  | 32.0  | 5381190   | 1.388 Qi    | v2 + cut down some latency        |
 | final   | 483884  | 32.0  | 5354654   | 1.284 Qi    | v3 + cut down more latency        |
 
-Cycle count is the results of my allies' patterns, which has 3000 cases.
+Cycle count is the results of my allies' patterns, which has 3000
+cases.
 
 ## PATTERN
 
 I thank my allies' for the patterns! :D
-

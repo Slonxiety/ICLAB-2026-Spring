@@ -8,7 +8,7 @@
 .
 ├── README.md
 ├── Lab01 - Lab12, MP, FP, OT, Bonus
-│   ├── readme.md
+│   ├── README.md
 │   ├── Final      (final uploaded untarred)
 │   ├── Production (production files / different versions)
 │   ├── Pattern    (pattern I made for the lab)
@@ -76,7 +76,8 @@ Account: ICLAB 127
 | Mid. Project |   8%   |  99.66 | 1st  |   21    |            |     2.895      |     1.791      |
 | Fin. Project |   8%   |  94.59 | 1st  | 7<br>11 |            | 1.354<br>1.575 | 0.137<br>0.222 |
 
-* Perf vs. 1de/2de meant the performance ratio against the best code of 1de/2de.
+* Perf vs. 1de/2de meant the performance ratio against the best code of
+  1de/2de.
 
 Bonus Score:
  - (+1%)   Google Form

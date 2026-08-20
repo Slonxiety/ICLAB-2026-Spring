@@ -1,4 +1,3 @@
-
 # Lab 02
 
 ## Production & Final
@@ -25,8 +24,13 @@ Cycle count is per pattern.
 
 This tool was used to generate smaller and deeper pipelined weighted multiplier.
 
-It was originally a tool for MAC generation. The general multiplier was replaced with weighted multiplier, and the accumulator part removed, so it could be used for this lab.
+It was originally a tool for MAC generation. The general multiplier was replaced
+with weighted multiplier, and the accumulator part removed, so it could be used
+for this lab.
 
-`ISP_retime_v1.v` and `ISP_retime_v2.v` are the process of converting LSC's bilinear interpolation process into weighted multiplier that has smaller area and could be retimed.
+`ISP_retime_v1.v` and `ISP_retime_v2.v` are the process of converting LSC's
+bilinear interpolation process into weighted multiplier that has smaller area
+and could be retimed.
 
-I had planned to release the mac generator as an independent repo, but I had been lazy for the past months. 
+I had planned to release the mac generator as an independent repo, but I had
+been lazy for the past months.
