@@ -22,5 +22,5 @@ Performance = Cycle Time * Area
 
 Generate cmp_and_swap submodule lists according to the given sorting network 
 
-More about sorting network:
+More about sorting network:\
 https://bertdobbelaere.github.io/sorting_networks.html

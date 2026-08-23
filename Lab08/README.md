@@ -2,7 +2,7 @@
 
 ## Production & Final
 
-Performance = Cycle * Area * Power$^2$ 
+Performance = Cycle * Area * Power$^2$\
 Cycle Time = 20ns
 
 | Version | Cycle | Power   | Area    | Performance | Details                                                        |
@@ -12,4 +12,3 @@ Cycle Time = 20ns
 | final   | 100   | 2.705 m | 114774  | 83.98       | Add register between mux to multiplier to reduce glitch power |
 
 Cycle counts are the result of TA's pattern, which contains 100 cases.
-

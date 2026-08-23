@@ -2,7 +2,7 @@
 
 ## Production & Final
 
-Performance 1 = Cycle * Cycle Time * APR Area
+Performance 1 = Cycle * Cycle Time * APR Area\
 Performance 2 = Cycle * Cycle Time * Average Power * Peak Power
 
 | Version      | Cycle  | CT   | APR Area | Avg P.  | Peak P. | Perf 1  | Perf 2 | Details                                                   |

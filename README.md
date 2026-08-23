@@ -5,6 +5,8 @@
 *I will write some thoughts here later*
 
 ## Files
+
+```text
 .
 ├── README.md
 ├── Lab01 - Lab12, MP, FP, OT, Bonus
@@ -15,14 +17,15 @@
 │   ├── Tool       (some python code / script that helped this lab)
 │   └── Best Code  (best code representation, in Lab03 & FP)
 └── Submission
-    └── \*.tar.gz  (final uploaded tar)
+    └── *.tar.gz  (final uploaded tar)
+```
 
 ## Statistics
 
-Registered: 143
+Registered: 143\
 Withdrawn:  60
 
-Average (Remained): 81.60
+Average (Remained): 81.60\
 Average (Pass):     85.44
 
 | Rank       | A+    | A     | A-    | B+    | B    | B-   | C+   | C    | C-   | E    |

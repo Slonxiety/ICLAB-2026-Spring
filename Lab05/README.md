@@ -10,7 +10,7 @@ Performance = (Cycle * Cycle Time) * Area * Non-Comb Area
 | v2         | -     | ~8.5 | -       | -        | -           | v1 bug fixed                        |
 | v3 (final) | 42998 | 6.7  | 2863516 | 137251   | 113.2 Qi    | remove div 3 div 9 for lower CT     |
 
-Cycle counts are the result of TA's pattern, which is per diffusion iteration.
+Cycle counts are the result of TA's pattern, which is per diffusion iteration.\
 I forgot to record the data for v1 and v2, but it should be roughly the same
 with v3 except for CT.
 

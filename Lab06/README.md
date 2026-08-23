@@ -11,7 +11,7 @@ Performance = Cycle * Cycle Time * Area
 | v1      | 0     | 15.0 | ~55000 | -           | Bug: in_valid overlapped with out_valid |
 | final   | 1     | 7.9  | 49472  | 390.8 K     |                                         |
 
-Cycle count is per pattern.
+Cycle count is per pattern.\
 Note: Both version require retimed to MET.
 
 ### SORT_IP

@@ -30,7 +30,7 @@ correctly passes in if the control signal handshake, e.g.
 - winc && !wfull
 
 However, the ruleset in this lab is that, valid signal could only be pulled up
-when ready is on.
+when ready is on.\
 I suppose both ruleset could be proven functionally correct, but the former one
 could not passes the later assertions.
 
@@ -42,13 +42,12 @@ more independently synchronized signals).
 
 Synchronized signals are ones that pass time boundary by N-DFF. For example:
 
-
 | Synchronizer    | Synchronized signals                                |
 | --------------- | --------------------------------------------------- |
 | Handshake sync. | sreq => dreq -> dvalid<br>dreq => sack -> sidle     |
 | FIFO sync.      | wptr => r_wptr -> rempty<br>rptr => w_rptr -> wfull |
 
-=> meant synchronization by N-DFF.
+=> meant synchronization by N-DFF.\
 -> meant logically reliance.
 
 In my design, every data passing down requires its data controlling signal to
